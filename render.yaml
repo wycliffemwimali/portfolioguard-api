@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: portfolioguard-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./portfolioguard-api/Dockerfile
+    dockerContext: .
+    healthCheckPath: /actuator/health/readiness
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: prod
+      - key: SERVER_PORT
+        value: 8080
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_USERNAME
+        sync: false
+      - key: DATABASE_PASSWORD
+        sync: false
+      - key: SNAPTRADE_OAUTH_CLIENT_ID
+        sync: false
+      - key: SNAPTRADE_OAUTH_CLIENT_SECRET
+        sync: false
+      - key: SNAPTRADE_REDIRECT_URI
+        sync: false
+      - key: FRONTEND_URL
+        sync: false

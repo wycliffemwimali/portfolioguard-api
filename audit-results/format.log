@@ -1,0 +1,10 @@
+src/App.tsx 400ms (unchanged)
+src/bootstrap.ts 18ms (unchanged)
+src/main.tsx 9ms (unchanged)
+src/services/api.test.ts 9ms (unchanged)
+src/services/api.ts 29ms (unchanged)
+src/style.css 182ms (unchanged)
+vite.config.ts 6ms
+playwright.config.ts 10ms
+e2e/demo.spec.ts 72ms
+e2e/startup.spec.ts 20ms (unchanged)

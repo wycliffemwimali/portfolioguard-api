@@ -1,0 +1,2 @@
+-- No financial data or credentials are persisted in this initial session-only release.
+-- Flyway owns schema history; feature tables will be added only with their retention policy.

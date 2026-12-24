@@ -1,0 +1,13 @@
+
+> portfolioguard-web@0.1.0 dev
+> vite --host 0.0.0.0 --port 5174
+
+
+  VITE v7.3.8  ready in 325 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: http://192.168.100.156:5174/
+  ➜  Network: http://172.17.0.1:5174/
+12:30:45 PM [vite] vite.config.ts changed, restarting server...
+12:30:45 PM [vite] server restarted.
+6:03:22 PM [vite] (client) hmr update /src/App.tsx

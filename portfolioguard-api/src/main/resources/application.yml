@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: portfolioguard-api
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/portfolioguard}
+    username: ${DATABASE_USERNAME:portfolioguard}
+    password: ${DATABASE_PASSWORD:local-only}
+    hikari:
+      maximum-pool-size: 5
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+server:
+  port: ${SERVER_PORT:8080}
+  servlet:
+    session:
+      timeout: 30m
+      cookie:
+        http-only: true
+        same-site: lax
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      probes:
+        enabled: true
+app:
+  frontend: ${FRONTEND_URL:http://localhost:5173}
+snaptrade:
+  client-id: ${SNAPTRADE_OAUTH_CLIENT_ID:}
+  client-secret: ${SNAPTRADE_OAUTH_CLIENT_SECRET:}
+  redirect-uri: ${SNAPTRADE_REDIRECT_URI:http://localhost:8080/api/auth/snaptrade/callback}

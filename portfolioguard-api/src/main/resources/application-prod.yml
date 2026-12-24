@@ -1,0 +1,15 @@
+server:
+  servlet:
+    session:
+      tracking-modes: cookie
+      cookie:
+        secure: true
+spring:
+  datasource:
+    url: ${DATABASE_URL}
+    username: ${DATABASE_USERNAME}
+    password: ${DATABASE_PASSWORD}
+app:
+  frontend: ${FRONTEND_URL}
+snaptrade:
+  redirect-uri: ${SNAPTRADE_REDIRECT_URI}

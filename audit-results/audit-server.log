@@ -1,0 +1,46 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.16)
+
+2026-12-24T12:30:26.766+03:00  INFO 47746 --- [portfolioguard-api] [           main] c.p.api.PortfolioGuardApplication        : Starting PortfolioGuardApplication v0.1.0 using Java 21.0.13.1 with PID 47746 (/home/toraa/Desktop/portfolioguard-api/portfolioguard-api/target/portfolioguard-api-0.1.0.jar started by toraa in /home/toraa/Desktop/portfolioguard-api)
+2026-12-24T12:30:26.772+03:00  INFO 47746 --- [portfolioguard-api] [           main] c.p.api.PortfolioGuardApplication        : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T12:30:29.356+03:00  INFO 47746 --- [portfolioguard-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24T12:30:29.405+03:00  INFO 47746 --- [portfolioguard-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 28 ms. Found 0 JPA repository interfaces.
+2026-12-24T12:30:30.871+03:00  INFO 47746 --- [portfolioguard-api] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-12-24T12:30:30.907+03:00  INFO 47746 --- [portfolioguard-api] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-24T12:30:30.908+03:00  INFO 47746 --- [portfolioguard-api] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-12-24T12:30:30.991+03:00  INFO 47746 --- [portfolioguard-api] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-24T12:30:30.994+03:00  INFO 47746 --- [portfolioguard-api] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4121 ms
+2026-12-24T12:30:31.912+03:00  INFO 47746 --- [portfolioguard-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-24T12:30:32.404+03:00  INFO 47746 --- [portfolioguard-api] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@312a738d
+2026-12-24T12:30:32.408+03:00  INFO 47746 --- [portfolioguard-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-24T12:30:32.477+03:00  INFO 47746 --- [portfolioguard-api] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/portfolioguard (PostgreSQL 17.12)
+2026-12-24T12:30:32.612+03:00  INFO 47746 --- [portfolioguard-api] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.080s)
+2026-12-24T12:30:32.652+03:00  INFO 47746 --- [portfolioguard-api] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 1
+2026-12-24T12:30:32.658+03:00  INFO 47746 --- [portfolioguard-api] [           main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-24T12:30:32.885+03:00  INFO 47746 --- [portfolioguard-api] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24T12:30:33.096+03:00  INFO 47746 --- [portfolioguard-api] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.53.Final
+2026-12-24T12:30:33.178+03:00  INFO 47746 --- [portfolioguard-api] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-24T12:30:33.908+03:00  INFO 47746 --- [portfolioguard-api] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24T12:30:34.068+03:00  INFO 47746 --- [portfolioguard-api] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.12
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24T12:30:34.719+03:00  INFO 47746 --- [portfolioguard-api] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24T12:30:34.728+03:00  INFO 47746 --- [portfolioguard-api] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24T12:30:36.520+03:00  INFO 47746 --- [portfolioguard-api] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-12-24T12:30:36.721+03:00  INFO 47746 --- [portfolioguard-api] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-12-24T12:30:36.752+03:00  INFO 47746 --- [portfolioguard-api] [           main] c.p.api.PortfolioGuardApplication        : Started PortfolioGuardApplication in 11.073 seconds (process running for 12.163)
+2026-12-24T12:31:13.109+03:00  INFO 47746 --- [portfolioguard-api] [nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-24T12:31:13.110+03:00  INFO 47746 --- [portfolioguard-api] [nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-24T12:31:13.112+03:00  INFO 47746 --- [portfolioguard-api] [nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
