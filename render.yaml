@@ -1,16 +1,16 @@
 services:
   - type: web
-    name: portfolioguard-api
+    name: portfolioguard
     runtime: docker
     plan: free
-    dockerfilePath: ./portfolioguard-api/Dockerfile
+    branch: main
+    autoDeployTrigger: checksPass
+    dockerfilePath: ./Dockerfile
     dockerContext: .
-    healthCheckPath: /actuator/health/readiness
+    healthCheckPath: /actuator/health
     envVars:
       - key: SPRING_PROFILES_ACTIVE
         value: prod
-      - key: SERVER_PORT
-        value: 8080
       - key: DATABASE_URL
         sync: false
       - key: DATABASE_USERNAME

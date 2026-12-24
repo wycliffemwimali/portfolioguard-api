@@ -1,5 +1,7 @@
 # PortfolioGuard
 
+Current deployment target: one Docker Render service serving React and Spring Boot, with Neon PostgreSQL. Use [Dockerfile](Dockerfile), [render.yaml](render.yaml), and [DEPLOYMENT.md](DEPLOYMENT.md). Earlier Vercel instructions are historical and unnecessary for this architecture.
+
 A read-only portfolio workspace for understanding holdings and concentration across brokerage accounts. Built for the SnapTrade Product Engineer application.
 
 **Status:** implemented core application; initial local OAuth and provider-backed portfolio loading were observed in the user’s screenshot on 2026-12-24. Live token refresh/revocation and public deployment remain unverified. See [PROJECT_STATUS.md](PROJECT_STATUS.md) for test evidence and remaining scope. Synthetic demo data is never evidence of a live integration.

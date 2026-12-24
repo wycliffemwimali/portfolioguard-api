@@ -1,4 +1,11 @@
 server:
+  forward-headers-strategy: native
+  tomcat:
+    threads:
+      max: 30
+      min-spare: 3
+    max-connections: 200
+    accept-count: 50
   servlet:
     session:
       tracking-modes: cookie
@@ -9,6 +16,12 @@ spring:
     url: ${DATABASE_URL}
     username: ${DATABASE_USERNAME}
     password: ${DATABASE_PASSWORD}
+    hikari:
+      maximum-pool-size: 3
+      minimum-idle: 0
+      connection-timeout: 10000
+      data-source-properties:
+        sslmode: verify-full
 app:
   frontend: ${FRONTEND_URL}
 snaptrade:

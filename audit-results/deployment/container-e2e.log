@@ -1,0 +1,15 @@
+
+Running 6 tests using 2 workers
+
+(node:69399) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:69398) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  2 [mobile] › e2e/demo.spec.ts:2:1 › public demo, filtering, currencies, risk and responsive navigation (1.8s)
+  ✓  1 [desktop] › e2e/demo.spec.ts:2:1 › public demo, filtering, currencies, risk and responsive navigation (2.1s)
+  ✓  3 [mobile] › e2e/demo.spec.ts:35:1 › live workspace does not show synthetic data (910ms)
+  ✓  4 [desktop] › e2e/demo.spec.ts:35:1 › live workspace does not show synthetic data (1.0s)
+  ✓  5 [mobile] › e2e/demo.spec.ts:43:1 › allocation order, account identity, refresh, settings and dark theme (1.7s)
+  ✓  6 [desktop] › e2e/demo.spec.ts:43:1 › allocation order, account identity, refresh, settings and dark theme (1.8s)
+
+  6 passed (6.6s)

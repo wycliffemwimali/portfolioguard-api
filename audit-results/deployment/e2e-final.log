@@ -1,0 +1,25 @@
+
+Running 12 tests using 4 workers
+
+(node:70087) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:70088) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:70094) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:70095) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 [mobile] › e2e/startup.spec.ts:3:1 › landing page starts without JavaScript errors (3.7s)
+  ✓   1 [desktop] › e2e/startup.spec.ts:3:1 › landing page starts without JavaScript errors (4.3s)
+  ✓   5 [mobile] › e2e/startup.spec.ts:14:1 › failed application download displays recovery instructions (579ms)
+  ✓   7 [mobile] › e2e/startup.spec.ts:27:1 › disabled JavaScript displays an explanation (595ms)
+  ✓   6 [desktop] › e2e/startup.spec.ts:14:1 › failed application download displays recovery instructions (869ms)
+  ✓   8 [desktop] › e2e/startup.spec.ts:27:1 › disabled JavaScript displays an explanation (516ms)
+  ✓   3 [desktop] › e2e/demo.spec.ts:2:1 › public demo, filtering, currencies, risk and responsive navigation (5.7s)
+  ✓   4 [mobile] › e2e/demo.spec.ts:2:1 › public demo, filtering, currencies, risk and responsive navigation (5.9s)
+  ✓   9 [desktop] › e2e/demo.spec.ts:35:1 › live workspace does not show synthetic data (1.4s)
+  ✓  10 [mobile] › e2e/demo.spec.ts:35:1 › live workspace does not show synthetic data (1.4s)
+  ✓  11 [desktop] › e2e/demo.spec.ts:43:1 › allocation order, account identity, refresh, settings and dark theme (2.8s)
+  ✓  12 [mobile] › e2e/demo.spec.ts:43:1 › allocation order, account identity, refresh, settings and dark theme (2.5s)
+
+  12 passed (12.2s)

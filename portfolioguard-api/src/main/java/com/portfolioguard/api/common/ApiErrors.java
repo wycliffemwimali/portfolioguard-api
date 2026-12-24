@@ -44,6 +44,11 @@ public class ApiErrors {
         .body(Map.of("message", "Thresholds must be between 1 and 100"));
   }
 
+  @ExceptionHandler(org.springframework.web.servlet.resource.NoResourceFoundException.class)
+  ResponseEntity<?> notFound(Exception e) {
+    return ResponseEntity.status(404).body(Map.of("message", "Resource not found"));
+  }
+
   @ExceptionHandler(Exception.class)
   ResponseEntity<?> other(Exception e) {
     return ResponseEntity.status(503)

@@ -1,0 +1,151 @@
+
+Running 12 tests using 4 workers
+
+(node:65481) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:65487) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:65488) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:65480) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 [mobile] › e2e/startup.spec.ts:3:1 › landing page starts without JavaScript errors (3.1s)
+  ✓   1 [desktop] › e2e/startup.spec.ts:3:1 › landing page starts without JavaScript errors (3.1s)
+  ✓   5 [mobile] › e2e/startup.spec.ts:14:1 › failed application download displays recovery instructions (856ms)
+  ✓   6 [desktop] › e2e/startup.spec.ts:14:1 › failed application download displays recovery instructions (1.0s)
+  ✓   7 [mobile] › e2e/startup.spec.ts:27:1 › disabled JavaScript displays an explanation (791ms)
+  ✓   8 [desktop] › e2e/startup.spec.ts:27:1 › disabled JavaScript displays an explanation (823ms)
+  ✘   3 [mobile] › e2e/demo.spec.ts:2:1 › public demo, filtering, currencies, risk and responsive navigation (7.6s)
+  ✘   4 [desktop] › e2e/demo.spec.ts:2:1 › public demo, filtering, currencies, risk and responsive navigation (7.7s)
+(node:66369) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:66381) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   9 [mobile] › e2e/demo.spec.ts:35:1 › live workspace does not show synthetic data (2.4s)
+  ✓  10 [desktop] › e2e/demo.spec.ts:35:1 › live workspace does not show synthetic data (2.7s)
+  ✘  11 [mobile] › e2e/demo.spec.ts:43:1 › allocation order, account identity, refresh, settings and dark theme (5.5s)
+  ✘  12 [desktop] › e2e/demo.spec.ts:43:1 › allocation order, account identity, refresh, settings and dark theme (5.5s)
+
+
+  1) [desktop] › e2e/demo.spec.ts:2:1 › public demo, filtering, currencies, risk and responsive navigation 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('$110,500.00', { exact: true })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('$110,500.00', { exact: true }) with timeout 5000ms
+      - waiting for getByText('$110,500.00', { exact: true })
+
+
+      11 |     page.getByRole("heading", { name: "Portfolio overview" }),
+      12 |   ).toBeVisible();
+    > 13 |   await expect(page.getByText("$110,500.00", { exact: true })).toBeVisible();
+         |                                                                ^
+      14 |   await page.getByRole("button", { name: "Holdings", exact: true }).click();
+      15 |   await page.getByRole("textbox", { name: "Search holdings" }).fill("NVDA");
+      16 |   await expect(page.locator("tbody tr")).toHaveCount(1);
+        at /home/toraa/Desktop/portfolioguard-api/portfolioguard-web/e2e/demo.spec.ts:13:64
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-public-demo-filtering-93f3f-k-and-responsive-navigation-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-public-demo-filtering-93f3f-k-and-responsive-navigation-desktop/error-context.md
+
+  2) [desktop] › e2e/demo.spec.ts:43:1 › allocation order, account identity, refresh, settings and dark theme 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('.legend > div').first()
+    Expected substring: "VTI"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toContainText" locator('.legend > div').first() with timeout 5000ms
+      - waiting for locator('.legend > div').first()
+
+
+      45 | }, info) => {
+      46 |   await page.goto("/app?demo=true");
+    > 47 |   await expect(page.locator(".legend > div").first()).toContainText("VTI");
+         |                                                       ^
+      48 |   const weights = await page.locator(".legend strong").allTextContents();
+      49 |   const values = weights.map((v) => Number(v.replace("%", "")));
+      50 |   expect(values).toEqual([...values].sort((a, b) => b - a));
+        at /home/toraa/Desktop/portfolioguard-api/portfolioguard-web/e2e/demo.spec.ts:47:55
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-allocation-order-acco-79b36-esh-settings-and-dark-theme-desktop/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-allocation-order-acco-79b36-esh-settings-and-dark-theme-desktop/error-context.md
+
+  3) [mobile] › e2e/demo.spec.ts:2:1 › public demo, filtering, currencies, risk and responsive navigation 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('$110,500.00', { exact: true })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('$110,500.00', { exact: true }) with timeout 5000ms
+      - waiting for getByText('$110,500.00', { exact: true })
+
+
+      11 |     page.getByRole("heading", { name: "Portfolio overview" }),
+      12 |   ).toBeVisible();
+    > 13 |   await expect(page.getByText("$110,500.00", { exact: true })).toBeVisible();
+         |                                                                ^
+      14 |   await page.getByRole("button", { name: "Holdings", exact: true }).click();
+      15 |   await page.getByRole("textbox", { name: "Search holdings" }).fill("NVDA");
+      16 |   await expect(page.locator("tbody tr")).toHaveCount(1);
+        at /home/toraa/Desktop/portfolioguard-api/portfolioguard-web/e2e/demo.spec.ts:13:64
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-public-demo-filtering-93f3f-k-and-responsive-navigation-mobile/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-public-demo-filtering-93f3f-k-and-responsive-navigation-mobile/error-context.md
+
+  4) [mobile] › e2e/demo.spec.ts:43:1 › allocation order, account identity, refresh, settings and dark theme 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('.legend > div').first()
+    Expected substring: "VTI"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toContainText" locator('.legend > div').first() with timeout 5000ms
+      - waiting for locator('.legend > div').first()
+
+
+      45 | }, info) => {
+      46 |   await page.goto("/app?demo=true");
+    > 47 |   await expect(page.locator(".legend > div").first()).toContainText("VTI");
+         |                                                       ^
+      48 |   const weights = await page.locator(".legend strong").allTextContents();
+      49 |   const values = weights.map((v) => Number(v.replace("%", "")));
+      50 |   expect(values).toEqual([...values].sort((a, b) => b - a));
+        at /home/toraa/Desktop/portfolioguard-api/portfolioguard-web/e2e/demo.spec.ts:47:55
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-allocation-order-acco-79b36-esh-settings-and-dark-theme-mobile/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-allocation-order-acco-79b36-esh-settings-and-dark-theme-mobile/error-context.md
+
+  4 failed
+    [desktop] › e2e/demo.spec.ts:2:1 › public demo, filtering, currencies, risk and responsive navigation 
+    [desktop] › e2e/demo.spec.ts:43:1 › allocation order, account identity, refresh, settings and dark theme 
+    [mobile] › e2e/demo.spec.ts:2:1 › public demo, filtering, currencies, risk and responsive navigation 
+    [mobile] › e2e/demo.spec.ts:43:1 › allocation order, account identity, refresh, settings and dark theme 
+  8 passed (19.9s)
